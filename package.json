@@ -1,0 +1,23 @@
+{
+  "name": "twitter-competitor-agent",
+  "version": "1.0.0",
+  "description": "AI agent that analyses competitor Twitter accounts and generates charts",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.95.1",
+    "@types/node": "^25.6.2",
+    "apify-client": "^2.23.2",
+    "canvas": "^3.2.3",
+    "chart.js": "^4.5.1",
+    "chartjs-node-canvas": "^5.0.0",
+    "dotenv": "^17.4.2",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  }
+}
